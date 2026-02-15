@@ -1,0 +1,16 @@
+We are looking for an experienced AI engineer to build an intelligent document query system that can retrieve and generate accurate answers from manuals, regulations, and technical documents.
+Scope of Work:
+Design and implement a document ingestion pipeline for PDFs and technical content
+Perform semantic chunking and metadata structuring
+Build a vector-based knowledge indexing system.
+Implement multi-stage retrieval with filtering and reranking
+Develop a reasoning layer that generates grounded answers from retrieved context
+Create API endpoints for searching with text, images, documents, and speech.
+Enable real-time streaming responses
+Implement rate limiting and scalable processing workflows
+Optimize retrieval accuracy and response latency
+
+
+Deliverable:
+A production-ready retrieval-augmented intelligence system that accurately answers queries using structured documentation.
+Looking for someone with strong experience in semantic search, RAG pipelines, and backend system design. Complete details of the task will be shared with the right candidate upon interview.
